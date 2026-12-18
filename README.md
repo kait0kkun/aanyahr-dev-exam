@@ -101,6 +101,7 @@ Things in the workbook worth knowing:
 
 ## Notes
 
+- **Sample data:** employee names and bank account numbers in the seed data are fake. Employee IDs, salaries and pay amounts come from the exam workbook.
 - **Duplicate header:** PAYREG has `MONTHLY SALARY RATE` twice in Row 1. PostgreSQL needs unique column names, so the second one is the column `MONTHLY SALARY RATE 2`. The export writes the original header back.
 - **Primary key:** every table has an extra identity `Id` column.
 - **Dates:** date columns are `DateOnly`, stored as `date`.
